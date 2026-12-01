@@ -1,0 +1,44 @@
+# Configuration of the violet app
+violet:
+  # Configuration of APIs
+  apis:
+    # Configuration of the icanhazdadjoke API
+    icanhazdadjoke:
+      # Host of the API
+      host: icanhazdadjoke.com
+
+      # Path of the API
+      path: null
+
+      # Port of the API
+      port: null
+
+      # Scheme of the API
+      scheme: https
+
+    # Configuration of the peony API
+    peony:
+      # Host of the API
+      host: peony.peony.svc.cluster.local
+
+      # Path of the API
+      path: null
+
+      # Port of the API
+      port: 40000
+
+      # Scheme of the API
+      scheme: http
+
+  # Enable debug mode
+  debug: true
+
+  # Configuration of the server
+  server:
+    # Port to listen on
+    port: 40030
+
+# Configuration of the service
+service:
+  # Port to listen on
+  port: 40030
