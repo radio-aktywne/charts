@@ -1,0 +1,21 @@
+# Version of chart API this chart is compatible with
+apiVersion: v2
+
+# Version of the chart itself
+version: "0.1.0"
+
+# Version of the app provided by this chart
+appVersion: "0.3.0"
+
+# Name of the chart
+name: peony
+
+# A short description of the chart
+description: Website content app 📝
+
+# Home page of the app
+home: https://radio-aktywne.github.io/peony
+
+# Source code repository of the app
+sources:
+  - https://github.com/radio-aktywne/peony
