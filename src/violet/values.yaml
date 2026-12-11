@@ -33,6 +33,13 @@ violet:
   # Enable debug mode
   debug: true
 
+  # Configuration related to localization
+  localization:
+    # Configuration of locales
+    locales:
+      # Locale to use when the client accepts none of the supported locales
+      default: pl
+
   # Configuration of the server
   server:
     # Port to listen on

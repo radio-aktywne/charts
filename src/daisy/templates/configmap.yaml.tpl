@@ -16,6 +16,7 @@ data:
   DAISY__IDENTITY__USERS__DEBUG__TRAITS__LOCALES__PREFERRED: {{ ((((((.Values.daisy).identity).users).debug).traits).locales).preferred | default "" | quote }}
   DAISY__IDENTITY__USERS__DEBUG__TRAITS__NAMES__DISPLAY: {{ required "daisy.identity.users.debug.traits.names.display is required" ((((((.Values.daisy).identity).users).debug).traits).names).display | quote }}
   DAISY__IDENTITY__USERS__DEBUG__TRAITS__PICTURES__PROFILE__URL: {{ (((((((.Values.daisy).identity).users).debug).traits).pictures).profile).url | default "" | quote }}
+  DAISY__LOCALIZATION__LOCALES__DEFAULT: {{ required "daisy.localization.locales.default is required" (((.Values.daisy).localization).locales).default | quote }}
   DAISY__SERVER__PORT: {{ required "daisy.server.port is required" ((.Values.daisy).server).port | int | quote }}
   DAISY__URLS__ORCHID__HOST: {{ required "daisy.urls.orchid.host is required" (((.Values.daisy).urls).orchid).host | quote }}
   DAISY__URLS__ORCHID__PATH: {{ (((.Values.daisy).urls).orchid).path | default "" | quote }}

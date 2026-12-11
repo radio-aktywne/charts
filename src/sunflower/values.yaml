@@ -16,7 +16,8 @@ sunflower:
       # Scheme of the API
       scheme: https
 
-  # Apps to display
+  # Apps to display as a list of objects
+  # with name, emoji, url and optional color (name of a theme color)
   apps: []
 
   # Enable debug mode
@@ -49,6 +50,14 @@ sunflower:
             profile:
               # Profile picture URL of the debug user
               url: null
+
+  # Configuration related to localization
+  localization:
+    # Configuration of locales
+    locales:
+      # Locale to use when neither the user's preferred locale
+      # nor the locales accepted by the client are supported
+      default: pl
 
   # Configuration of the server
   server:

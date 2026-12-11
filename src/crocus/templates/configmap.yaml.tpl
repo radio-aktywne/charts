@@ -12,6 +12,7 @@ data:
   CROCUS__APIS__SCORPION__PORT: {{ (((.Values.crocus).apis).scorpion).port | int | default "" | quote }}
   CROCUS__APIS__SCORPION__SCHEME: {{ required "crocus.apis.scorpion.scheme is required" (((.Values.crocus).apis).scorpion).scheme | quote }}
   CROCUS__DEBUG: {{ required "crocus.debug is required" (.Values.crocus).debug | quote }}
+  CROCUS__LOCALIZATION__LOCALES__DEFAULT: {{ required "crocus.localization.locales.default is required" (((.Values.crocus).localization).locales).default | quote }}
   CROCUS__SERVER__PORT: {{ required "crocus.server.port is required" ((.Values.crocus).server).port | int | quote }}
   CROCUS__URLS__ORCHID__HOST: {{ required "crocus.urls.orchid.host is required" (((.Values.crocus).urls).orchid).host | quote }}
   CROCUS__URLS__ORCHID__PATH: {{ (((.Values.crocus).urls).orchid).path | default "" | quote }}

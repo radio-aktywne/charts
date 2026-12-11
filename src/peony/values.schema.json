@@ -143,6 +143,15 @@
           "required": ["port"],
           "type": "object"
         },
+        "uploads": {
+          "properties": {
+            "limit": {
+              "type": "integer"
+            }
+          },
+          "required": ["limit"],
+          "type": "object"
+        },
         "urls": {
           "properties": {
             "public": {
@@ -183,6 +192,7 @@
         "jade",
         "secret",
         "server",
+        "uploads",
         "urls",
         "zircon"
       ],

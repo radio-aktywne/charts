@@ -12,6 +12,7 @@ data:
   PEONY__JADE__S3__PORT: {{ (((.Values.peony).jade).s3).port | int | default "" | quote }}
   PEONY__JADE__S3__SECURE: {{ required "peony.jade.s3.secure is required" (((.Values.peony).jade).s3).secure | quote }}
   PEONY__SERVER__PORT: {{ required "peony.server.port is required" ((.Values.peony).server).port | int | quote }}
+  PEONY__UPLOADS__LIMIT: {{ required "peony.uploads.limit is required" ((.Values.peony).uploads).limit | int | quote }}
   PEONY__URLS__PUBLIC: {{ required "peony.urls.public is required" ((.Values.peony).urls).public | join "," | quote }}
   PEONY__ZIRCON__SQL__HOST: {{ required "peony.zircon.sql.host is required" (((.Values.peony).zircon).sql).host | quote }}
   PEONY__ZIRCON__SQL__PORT: {{ required "peony.zircon.sql.port is required" (((.Values.peony).zircon).sql).port | int | quote }}

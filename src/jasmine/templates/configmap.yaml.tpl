@@ -20,6 +20,7 @@ data:
   JASMINE__IDENTITY__USERS__DEBUG__TRAITS__LOCALES__PREFERRED: {{ ((((((.Values.jasmine).identity).users).debug).traits).locales).preferred | default "" | quote }}
   JASMINE__IDENTITY__USERS__DEBUG__TRAITS__NAMES__DISPLAY: {{ required "jasmine.identity.users.debug.traits.names.display is required" ((((((.Values.jasmine).identity).users).debug).traits).names).display | quote }}
   JASMINE__IDENTITY__USERS__DEBUG__TRAITS__PICTURES__PROFILE__URL: {{ (((((((.Values.jasmine).identity).users).debug).traits).pictures).profile).url | default "" | quote }}
+  JASMINE__LOCALIZATION__LOCALES__DEFAULT: {{ required "jasmine.localization.locales.default is required" (((.Values.jasmine).localization).locales).default | quote }}
   JASMINE__SERVER__PORT: {{ required "jasmine.server.port is required" ((.Values.jasmine).server).port | int | quote }}
   JASMINE__URLS__ORCHID__HOST: {{ required "jasmine.urls.orchid.host is required" (((.Values.jasmine).urls).orchid).host | quote }}
   JASMINE__URLS__ORCHID__PATH: {{ (((.Values.jasmine).urls).orchid).path | default "" | quote }}

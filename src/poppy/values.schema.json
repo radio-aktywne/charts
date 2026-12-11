@@ -211,6 +211,21 @@
           "required": ["users"],
           "type": "object"
         },
+        "localization": {
+          "properties": {
+            "locales": {
+              "properties": {
+                "default": {
+                  "type": "string"
+                }
+              },
+              "required": ["default"],
+              "type": "object"
+            }
+          },
+          "required": ["locales"],
+          "type": "object"
+        },
         "server": {
           "properties": {
             "port": {
@@ -284,7 +299,15 @@
           "type": "object"
         }
       },
-      "required": ["apis", "debug", "identity", "server", "srt", "urls"],
+      "required": [
+        "apis",
+        "debug",
+        "identity",
+        "localization",
+        "server",
+        "srt",
+        "urls"
+      ],
       "type": "object"
     },
     "service": {

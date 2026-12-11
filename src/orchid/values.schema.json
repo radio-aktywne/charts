@@ -86,6 +86,21 @@
         "debug": {
           "type": "boolean"
         },
+        "localization": {
+          "properties": {
+            "locales": {
+              "properties": {
+                "default": {
+                  "type": "string"
+                }
+              },
+              "required": ["default"],
+              "type": "object"
+            }
+          },
+          "required": ["locales"],
+          "type": "object"
+        },
         "oidc": {
           "properties": {
             "google": {
@@ -182,7 +197,14 @@
           "type": "object"
         }
       },
-      "required": ["apis", "debug", "secrets", "server", "urls"],
+      "required": [
+        "apis",
+        "debug",
+        "localization",
+        "secrets",
+        "server",
+        "urls"
+      ],
       "type": "object"
     },
     "pod": {

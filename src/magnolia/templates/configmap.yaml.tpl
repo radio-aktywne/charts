@@ -20,6 +20,7 @@ data:
   MAGNOLIA__IDENTITY__USERS__DEBUG__TRAITS__LOCALES__PREFERRED: {{ ((((((.Values.magnolia).identity).users).debug).traits).locales).preferred | default "" | quote }}
   MAGNOLIA__IDENTITY__USERS__DEBUG__TRAITS__NAMES__DISPLAY: {{ required "magnolia.identity.users.debug.traits.names.display is required" ((((((.Values.magnolia).identity).users).debug).traits).names).display | quote }}
   MAGNOLIA__IDENTITY__USERS__DEBUG__TRAITS__PICTURES__PROFILE__URL: {{ (((((((.Values.magnolia).identity).users).debug).traits).pictures).profile).url | default "" | quote }}
+  MAGNOLIA__LOCALIZATION__LOCALES__DEFAULT: {{ required "magnolia.localization.locales.default is required" (((.Values.magnolia).localization).locales).default | quote }}
   MAGNOLIA__SERVER__PORT: {{ required "magnolia.server.port is required" ((.Values.magnolia).server).port | int | quote }}
   MAGNOLIA__URLS__ORCHID__HOST: {{ required "magnolia.urls.orchid.host is required" (((.Values.magnolia).urls).orchid).host | quote }}
   MAGNOLIA__URLS__ORCHID__PATH: {{ (((.Values.magnolia).urls).orchid).path | default "" | quote }}
