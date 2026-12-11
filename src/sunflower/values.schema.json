@@ -94,6 +94,9 @@
         "apps": {
           "items": {
             "properties": {
+              "color": {
+                "type": "string"
+              },
               "emoji": {
                 "type": "string"
               },
@@ -172,6 +175,21 @@
           "required": ["users"],
           "type": "object"
         },
+        "localization": {
+          "properties": {
+            "locales": {
+              "properties": {
+                "default": {
+                  "type": "string"
+                }
+              },
+              "required": ["default"],
+              "type": "object"
+            }
+          },
+          "required": ["locales"],
+          "type": "object"
+        },
         "server": {
           "properties": {
             "port": {
@@ -206,7 +224,15 @@
           "type": "object"
         }
       },
-      "required": ["apis", "apps", "debug", "identity", "server", "urls"],
+      "required": [
+        "apis",
+        "apps",
+        "debug",
+        "identity",
+        "localization",
+        "server",
+        "urls"
+      ],
       "type": "object"
     }
   },

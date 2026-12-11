@@ -16,6 +16,7 @@ data:
   TULIP__IDENTITY__USERS__DEBUG__TRAITS__LOCALES__PREFERRED: {{ ((((((.Values.tulip).identity).users).debug).traits).locales).preferred | default "" | quote }}
   TULIP__IDENTITY__USERS__DEBUG__TRAITS__NAMES__DISPLAY: {{ required "tulip.identity.users.debug.traits.names.display is required" ((((((.Values.tulip).identity).users).debug).traits).names).display | quote }}
   TULIP__IDENTITY__USERS__DEBUG__TRAITS__PICTURES__PROFILE__URL: {{ (((((((.Values.tulip).identity).users).debug).traits).pictures).profile).url | default "" | quote }}
+  TULIP__LOCALIZATION__LOCALES__DEFAULT: {{ required "tulip.localization.locales.default is required" (((.Values.tulip).localization).locales).default | quote }}
   TULIP__SERVER__PORT: {{ required "tulip.server.port is required" ((.Values.tulip).server).port | int | quote }}
   TULIP__URLS__ORCHID__HOST: {{ required "tulip.urls.orchid.host is required" (((.Values.tulip).urls).orchid).host | quote }}
   TULIP__URLS__ORCHID__PATH: {{ (((.Values.tulip).urls).orchid).path | default "" | quote }}

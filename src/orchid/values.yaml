@@ -33,11 +33,19 @@ orchid:
   # Enable debug mode
   debug: true
 
+  # Configuration related to localization
+  localization:
+    # Configuration of locales
+    locales:
+      # Locale to use when neither the user's preferred locale
+      # nor the locales accepted by the client are supported
+      default: pl
+
   # Configuration of OIDC Identity Providers
   oidc:
     # Configuration of Google IdP
     google:
-      # Domain of the Google organization
+      # Domain of the Google organization to enforce when logging in
       domain: null
 
   # Configuration of secrets

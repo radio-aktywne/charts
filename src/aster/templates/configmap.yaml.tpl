@@ -20,6 +20,7 @@ data:
   ASTER__IDENTITY__USERS__DEBUG__TRAITS__LOCALES__PREFERRED: {{ ((((((.Values.aster).identity).users).debug).traits).locales).preferred | default "" | quote }}
   ASTER__IDENTITY__USERS__DEBUG__TRAITS__NAMES__DISPLAY: {{ required "aster.identity.users.debug.traits.names.display is required" ((((((.Values.aster).identity).users).debug).traits).names).display | quote }}
   ASTER__IDENTITY__USERS__DEBUG__TRAITS__PICTURES__PROFILE__URL: {{ (((((((.Values.aster).identity).users).debug).traits).pictures).profile).url | default "" | quote }}
+  ASTER__LOCALIZATION__LOCALES__DEFAULT: {{ required "aster.localization.locales.default is required" (((.Values.aster).localization).locales).default | quote }}
   ASTER__SERVER__PORT: {{ required "aster.server.port is required" ((.Values.aster).server).port | int | quote }}
   ASTER__URLS__ORCHID__HOST: {{ required "aster.urls.orchid.host is required" (((.Values.aster).urls).orchid).host | quote }}
   ASTER__URLS__ORCHID__PATH: {{ (((.Values.aster).urls).orchid).path | default "" | quote }}

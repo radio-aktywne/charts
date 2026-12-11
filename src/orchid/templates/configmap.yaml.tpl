@@ -12,6 +12,7 @@ data:
   ORCHID__APIS__ICANHAZDADJOKE__PORT: {{ (((.Values.orchid).apis).icanhazdadjoke).port | int | default "" | quote }}
   ORCHID__APIS__ICANHAZDADJOKE__SCHEME: {{ required "orchid.apis.icanhazdadjoke.scheme is required" (((.Values.orchid).apis).icanhazdadjoke).scheme | quote }}
   ORCHID__DEBUG: {{ required "orchid.debug is required" (.Values.orchid).debug | quote }}
+  ORCHID__LOCALIZATION__LOCALES__DEFAULT: {{ required "orchid.localization.locales.default is required" (((.Values.orchid).localization).locales).default | quote }}
   ORCHID__OIDC__GOOGLE__DOMAIN: {{ (((.Values.orchid).oidc).google).domain | default "" | quote }}
   ORCHID__SERVER__PORT: {{ required "orchid.server.port is required" ((.Values.orchid).server).port | int | quote }}
   ORCHID__URLS__CROCUS__HOST: {{ required "orchid.urls.crocus.host is required" (((.Values.orchid).urls).crocus).host | quote }}

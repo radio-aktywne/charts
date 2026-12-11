@@ -112,6 +112,21 @@
         "debug": {
           "type": "boolean"
         },
+        "localization": {
+          "properties": {
+            "locales": {
+              "properties": {
+                "default": {
+                  "type": "string"
+                }
+              },
+              "required": ["default"],
+              "type": "object"
+            }
+          },
+          "required": ["locales"],
+          "type": "object"
+        },
         "server": {
           "properties": {
             "port": {
@@ -122,7 +137,7 @@
           "type": "object"
         }
       },
-      "required": ["apis", "debug", "server"],
+      "required": ["apis", "debug", "localization", "server"],
       "type": "object"
     }
   },

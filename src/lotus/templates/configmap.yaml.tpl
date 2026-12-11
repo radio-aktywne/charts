@@ -16,6 +16,7 @@ data:
   LOTUS__IDENTITY__USERS__DEBUG__TRAITS__LOCALES__PREFERRED: {{ ((((((.Values.lotus).identity).users).debug).traits).locales).preferred | default "" | quote }}
   LOTUS__IDENTITY__USERS__DEBUG__TRAITS__NAMES__DISPLAY: {{ required "lotus.identity.users.debug.traits.names.display is required" ((((((.Values.lotus).identity).users).debug).traits).names).display | quote }}
   LOTUS__IDENTITY__USERS__DEBUG__TRAITS__PICTURES__PROFILE__URL: {{ (((((((.Values.lotus).identity).users).debug).traits).pictures).profile).url | default "" | quote }}
+  LOTUS__LOCALIZATION__LOCALES__DEFAULT: {{ required "lotus.localization.locales.default is required" (((.Values.lotus).localization).locales).default | quote }}
   LOTUS__SERVER__PORT: {{ required "lotus.server.port is required" ((.Values.lotus).server).port | int | quote }}
   LOTUS__URLS__ORCHID__HOST: {{ required "lotus.urls.orchid.host is required" (((.Values.lotus).urls).orchid).host | quote }}
   LOTUS__URLS__ORCHID__PATH: {{ (((.Values.lotus).urls).orchid).path | default "" | quote }}

@@ -58,6 +58,11 @@ peony:
     # Port to listen on
     port: 40000
 
+  # Configuration of uploads
+  uploads:
+    # Maximum size of uploaded files in bytes
+    limit: 1073741824
+
   # Configuration of the URLs
   urls:
     # Public URLs of the app
