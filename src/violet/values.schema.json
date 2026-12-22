@@ -69,6 +69,24 @@
       "properties": {
         "apis": {
           "properties": {
+            "beaver": {
+              "properties": {
+                "host": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": ["null", "string"]
+                },
+                "port": {
+                  "type": ["integer", "null"]
+                },
+                "scheme": {
+                  "type": "string"
+                }
+              },
+              "required": ["host", "scheme"],
+              "type": "object"
+            },
             "icanhazdadjoke": {
               "properties": {
                 "host": {
@@ -106,7 +124,7 @@
               "type": "object"
             }
           },
-          "required": ["icanhazdadjoke", "peony"],
+          "required": ["beaver", "icanhazdadjoke", "peony"],
           "type": "object"
         },
         "debug": {
@@ -135,9 +153,36 @@
           },
           "required": ["port"],
           "type": "object"
+        },
+        "urls": {
+          "properties": {
+            "quokka": {
+              "properties": {
+                "host": {
+                  "type": "string"
+                },
+                "mount": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": ["null", "string"]
+                },
+                "port": {
+                  "type": ["integer", "null"]
+                },
+                "scheme": {
+                  "type": "string"
+                }
+              },
+              "required": ["host", "mount", "scheme"],
+              "type": "object"
+            }
+          },
+          "required": ["quokka"],
+          "type": "object"
         }
       },
-      "required": ["apis", "debug", "localization", "server"],
+      "required": ["apis", "debug", "localization", "server", "urls"],
       "type": "object"
     }
   },

@@ -1,5 +1,21 @@
 # Configuration of the peony app
 peony:
+  # Configuration of APIs
+  apis:
+    # Configuration of the beaver API
+    beaver:
+      # Host of the API
+      host: beaver.beaver.svc.cluster.local
+
+      # Path of the API
+      path: null
+
+      # Port of the API
+      port: 10500
+
+      # Scheme of the API
+      scheme: http
+
   # Enable debug mode
   debug: true
 
@@ -49,6 +65,14 @@ peony:
 
       # User to authenticate with the S3 API
       user: readwrite
+
+  # Configuration related to localization
+  localization:
+    # Configuration of locales
+    locales:
+      # Locale to use when neither the user's preferred locale
+      # nor the locales accepted by the client are supported
+      default: pl
 
   # Secret for signing and encryption
   secret: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX

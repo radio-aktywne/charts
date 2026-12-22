@@ -2,6 +2,20 @@
 violet:
   # Configuration of APIs
   apis:
+    # Configuration of the beaver API
+    beaver:
+      # Host of the API
+      host: beaver.beaver.svc.cluster.local
+
+      # Path of the API
+      path: null
+
+      # Port of the API
+      port: 10500
+
+      # Scheme of the API
+      scheme: http
+
     # Configuration of the icanhazdadjoke API
     icanhazdadjoke:
       # Host of the API
@@ -44,6 +58,25 @@ violet:
   server:
     # Port to listen on
     port: 40030
+
+  # Configuration of the URLs
+  urls:
+    # Configuration of the quokka URL
+    quokka:
+      # Host of the URL
+      host: localhost
+
+      # Mount point of the stream
+      mount: stream
+
+      # Path of the URL
+      path: null
+
+      # Port of the URL
+      port: 10000
+
+      # Scheme of the URL
+      scheme: http
 
 # Configuration of the service
 service:
