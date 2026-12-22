@@ -41,6 +41,30 @@
     },
     "peony": {
       "properties": {
+        "apis": {
+          "properties": {
+            "beaver": {
+              "properties": {
+                "host": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": ["null", "string"]
+                },
+                "port": {
+                  "type": ["integer", "null"]
+                },
+                "scheme": {
+                  "type": "string"
+                }
+              },
+              "required": ["host", "scheme"],
+              "type": "object"
+            }
+          },
+          "required": ["beaver"],
+          "type": "object"
+        },
         "debug": {
           "type": "boolean"
         },
@@ -131,6 +155,21 @@
           "required": ["s3"],
           "type": "object"
         },
+        "localization": {
+          "properties": {
+            "locales": {
+              "properties": {
+                "default": {
+                  "type": "string"
+                }
+              },
+              "required": ["default"],
+              "type": "object"
+            }
+          },
+          "required": ["locales"],
+          "type": "object"
+        },
         "secret": {
           "type": "string"
         },
@@ -187,9 +226,11 @@
         }
       },
       "required": [
+        "apis",
         "debug",
         "identity",
         "jade",
+        "localization",
         "secret",
         "server",
         "uploads",
